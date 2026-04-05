@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.82.0",
+    "@trigger.dev/sdk": "4.4.3"
+  },
+  "devDependencies": {
+    "@trigger.dev/build": "4.4.3"
+  }
+}

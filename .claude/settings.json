@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(schedule)",
+      "Skill(schedule:*)",
+      "Read(//c/Users/rober/.claude/**)",
+      "Bash(npx trigger.dev@latest deploy)",
+      "Bash(npm install:*)",
+      "Bash(npx trigger.dev@4.4.3 deploy)"
+    ]
+  }
+}
